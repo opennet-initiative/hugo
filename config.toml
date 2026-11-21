@@ -72,11 +72,6 @@ lastmod = ["lastmod", ":git", "date"]
   name = "Wiki"
   weight = 20
 
-[[menu.main]]
-  url = "https://docs.opennet-initiative.de/wiki/Spezial:Kontakt"
-  name = "Kontakt"
-  weight = 30
-
 [[menu.footer]]
   url = "#"
   name = "Link"
