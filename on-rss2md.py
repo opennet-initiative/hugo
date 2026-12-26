@@ -23,7 +23,7 @@ if rss_title.find('Opennet') == -1:
 
 out_md = "" #for Markdown output
 count = 0
-for item in tree.findall('./channel/item'):
+for item in tree.find_all('./channel/item'):
     if count >= 5:
         break   #only show first 5 items
     else:
@@ -37,7 +37,7 @@ for item in tree.findall('./channel/item'):
     html = BeautifulSoup(descr.text, features="lxml")
     #add colon character because after html2text conversion we need to 
     # make clear what is headline and what is normal text.
-    for h in html.findAll(re.compile("h[1-5]")): #matches h1, h2, h3, ...
+    for h in html.find_all(re.compile("h[1-5]")): #matches h1, h2, h3, ...
         h.string = h.string + ": "
 
     abstract = html.get_text()[0:300]
