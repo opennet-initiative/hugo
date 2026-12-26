@@ -1,0 +1,29 @@
+--- a/layouts/partials/helpers/fragments.html
++++ b/layouts/partials/helpers/fragments.html
+@@ -90,7 +90,10 @@
+     case to find the root directory. $real_page is added to find the page
+     directory as well. */}}
+   {{- $page_scratch.Set "sections" (slice "/") -}}
+-  {{- $sections := findRE "[^\\/]+" $real_page.CurrentSection.File.Dir -}}
++  {{- $sections := slice -}}
++  {{- with $real_page.CurrentSection.File -}}
++    {{- $sections = findRE "[^\\/]+" .Dir -}}
++  {{- end -}}
+   {{- range ($sections | default (slice)) -}}
+     {{- $page_scratch.Add "sections" . -}}
+   {{- end -}}
+@@ -106,9 +109,11 @@
+       {{- if ne $real_page.Kind "page" -}}
+         {{/* Last item is the page being rendered. If it's a section or homepage,
+           fragments must be at _index directory */}}
+-        {{- $page := printf "%s%s" $real_page.File.Dir "_index" -}}
+-        {{- $page_scratch.Set "active_page_default" ($default_site.GetPage "page" $page) -}}
+-        {{- $page_scratch.Set "active_page" ($real_page.Site.GetPage "page" $page) -}}
++        {{- with $real_page.File -}}
++          {{- $page := printf "%s%s" .Dir "_index" -}}
++          {{- $page_scratch.Set "active_page_default" ($default_site.GetPage "page" $page) -}}
++          {{- $page_scratch.Set "active_page" ($real_page.Site.GetPage "page" $page) -}}
++        {{- end -}}
+       {{- else if $page -}}
+         {{- $page_scratch.Set "active_page_default" $page -}}
+         {{- $page_scratch.Set "active_page" $page -}}
