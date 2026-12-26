@@ -36,15 +36,6 @@ lastmod = ["lastmod", ":git", "date"]
     favicon = "favicon.ico"
     favicon_ico_sizes = "16x16 32x32"
     favicon_png = "favicon.png"
-    #favicon_svg = "favicon.svg"
-
-  # Piwik tracking
-  [params.analytics.piwik]
-    #url = ""
-    #id = ""
-    #domain = "" # Track subdomains via "*.example.com"
-    # Optional hash for integrity check
-    #hash = "sha512-RfeD0pacGTqy9m7U6PgehQfS4cc7SIt+e+P+H5e848kEvB/RW84CUGO3O4O3LNbxjevym6KPUZ8muPsMrI8WIw=="
 
   # Optional, global disable switch for fontawesome related files
   # For custom fontawesome js files use the custom.js method
@@ -66,12 +57,16 @@ lastmod = ["lastmod", ":git", "date"]
 # Keep an eye out for updates. These will be moved out to make navbar more
 # configurable.
 
-
 [[menu.main]]
   url =  "https://docs.opennet-initiative.de/"
   name = "Wiki"
   weight = 20
 
+[[menu.main]]
+  url = "https://docs.opennet-initiative.de/wiki/Impressum#E-Mail"
+  name = "Kontakt"
+  weight = 30
+  
 [[menu.footer]]
   url = "#"
   name = "Link"
@@ -86,12 +81,6 @@ lastmod = ["lastmod", ":git", "date"]
   url = "#"
   name = "Tiny Link"
   weight = 30
-
-[[menu.copyright_footer]]
-  url = "https://docs.opennet-initiative.de/wiki/Spezial:Kontakt"
-  name = "Kontakt"
-  weight = 10
-
 
 [[menu.copyright_footer]]
   url = "https://docs.opennet-initiative.de/wiki/Opennet:Datenschutz"
