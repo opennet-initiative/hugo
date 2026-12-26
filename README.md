@@ -1,4 +1,4 @@
-Hier findest du die Startseiten von https://www2.opennet-initiative.de
+Hier findest du die Startseiten von https://www.opennet-initiative.de
 
 Die Seite wird mit https://hugo.io erstellt und nutzt das Thema Syna (https://about.okkur.org/syna/).
 
