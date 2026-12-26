@@ -23,7 +23,7 @@ if rss_title.find('Opennet') == -1:
 
 out_md = "" #for Markdown output
 count = 0
-for item in tree.find_all('./channel/item'):
+for item in tree.findall('./channel/item'):
     if count >= 5:
         break   #only show first 5 items
     else:
