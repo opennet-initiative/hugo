@@ -1,0 +1,13 @@
+diff --git a/layouts/partials/js.html b/layouts/partials/js.html
+index 62f0d4ec..4ecb9bcb 100644
+--- a/layouts/partials/js.html
++++ b/layouts/partials/js.html
+@@ -39,7 +39,7 @@
+     {{- end -}}
+   {{- end -}}
+ {{- end -}}
+-{{- template "_internal/google_analytics_async.html" . -}}
++{{- template "_internal/google_analytics.html" . -}}
+ 
+ {{- if .Site.Params.analytics.piwik -}}
+   {{- partial "_analytics/piwik.html" . -}}
