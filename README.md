@@ -6,7 +6,7 @@ Syna 0.17.4. benötigt mindestens Hugo 0.76.
 
 ## Installation
 
-Siehe https://github.com/opennet-initiative/ansible/ roles/www-frontpage
+Siehe https://github.com/opennet-initiative/ansible/ roles/www-server
 
 Bei einer Aktualisierung kann nochmals Opennet ansible aufgerufen werden, so dass dieses Repository auf unseren Servern aufgefrischt wird.
 
@@ -28,4 +28,4 @@ Der Ablauf hierfür ist folgender:
 
 ## Weitere Dokumentation
 
-Es gibt weitere Dokumentation im Wiki unter https://wiki.opennet-initiative.de/wiki/Startseite_Webauftritt#Entwicklung
+Es gibt weitere Dokumentation im Wiki unter https://docs.opennet-initiative.de/wiki/Server_Installation/hugo
