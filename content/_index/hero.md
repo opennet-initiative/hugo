@@ -17,5 +17,34 @@ subtitle = "Freifunk nach Mecklenburger Art"
   #width = "750px" # optional - will default to image width
   height = "200px" # optional - will default to image height
 
+[[buttons]]
+  text = "Impressum"
+  url = "https://docs.opennet-initiative.de/wiki/Impressum"
+  color = "primary"
+
+[[buttons]]
+  text = "Datenschutz"
+  url = "https://docs.opennet-initiative.de/wiki/Opennet:Datenschutz"
+  color = "primary"
+
+[[buttons]]
+  text = "Wiki"
+  url = "https://docs.opennet-initiative.de/"
+  color = "primary"
+
+[[buttons]]
+  text = "Karte"
+  url = "https://map.opennet-initiative.de/"
+  color = "primary"
+
+[[buttons]]
+  text = "CA"
+  url = "https://ca.opennet-initiative.de/"
+  color = "primary"
+
+[[buttons]]
+  text = "Monitoring"
+  url = "https://monitoring.opennet-initiative.de/"
+  color = "primary"
 
 +++
