@@ -28,7 +28,7 @@ subtitle = "Freifunk nach Mecklenburger Art"
   color = "primary"
 
 [[buttons]]
-  text = "Wiki"
+  text = "Dokumentation"
   url = "https://docs.opennet-initiative.de/"
   color = "primary"
 
@@ -44,7 +44,7 @@ subtitle = "Freifunk nach Mecklenburger Art"
 
 [[buttons]]
   text = "Monitoring"
-  url = "https://monitoring.opennet-initiative.de/"
+  url = "https://monitor.opennet-initiative.de/"
   color = "primary"
 
 +++
