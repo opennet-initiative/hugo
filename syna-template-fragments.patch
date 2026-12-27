@@ -58,27 +58,3 @@ index 2d2d22ed..1bb92b53 100644
    {{- if and (eq $lang $default_lang) (eq (len (findRE "\\.\\w{2}\\.md" .path)) 0) -}}
      {{- $page_scratch.Add "fragments" .resource -}}
    {{- else if and (ne $lang $default_lang) (or $is_resource_same_language $is_resource_single_language) -}}
-@@ -177,15 +185,19 @@
- {{- if $page_scratch.Get "fragments" -}}
-   {{- range ($page_scratch.Get "fragments") -}}
-     {{- $name := replace .Name "/index" "" -}}
--    {{- if ne $root.File nil -}}
--      {{- $directory_same_name := in ($page_scratch.Get "fragments_directory_name") (printf "%s%s/" $root.File.Dir (replace $name ".md" "")) -}}
-+    {{- $root_file_dir := "" -}}
-+{{- with $root.File -}}
-+  {{- $root_file_dir = .Dir -}}
-+{{- end -}}
-+{{- if or (ne $root.File nil) (eq $real_page.Kind "home") -}}
-+      {{- $directory_same_name := in ($page_scratch.Get "fragments_directory_name") (printf "%s%s/" $root_file_dir (replace $name ".md" "")) -}}
-       {{- if and (not .Params.disabled) (isset .Params "fragment") (not $directory_same_name) -}}
-         {{- if or $is_404 (ne .Params.fragment "404") -}}
--          {{- if and (eq .Params.fragment "config") (not (where ($page_scratch.Get "page_config") ".Name" $name)) (ne .Params.hide) -}}
-+          {{- if and (eq .Params.fragment "config") (not (where ($page_scratch.Get "page_config") ".Name" $name)) (not .Params.hide) -}}
-             {{- $page_scratch.Add "page_config" . -}}
-           {{- else if not (where ($page_scratch.Get "page_fragments") ".Name" $name) -}}
-             {{- $page_scratch.Add "page_fragments" . -}}
--            {{- $page_scratch.Add "fragments_directory_name" (printf "%s%s/" $root.File.Dir (replace $name ".md" "")) -}}
-+            {{- $page_scratch.Add "fragments_directory_name" (printf "%s%s/" $root_file_dir (replace $name ".md" "")) -}}
-             {{- if isset .Params "padding" -}}
-               {{- $page_scratch.Add "experimentals_used_messages" "FrontMatter variable 'padding' is experimental and may get removed without notice" -}}
-             {{- end -}}
