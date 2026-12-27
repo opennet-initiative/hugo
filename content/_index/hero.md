@@ -48,7 +48,7 @@ subtitle = "Freifunk nach Mecklenburger Art"
   color = "primary"
 
 [[buttons]]
-  text = "Monitoring"
+  text = "Monitor"
   url = "https://monitor.opennet-initiative.de/"
   color = "primary"
 
