@@ -29,7 +29,7 @@ subtitle = "Freifunk nach Mecklenburger Art"
 
 [[buttons]]
   text = "Mitmachen"
-  url = "https://docs.opennet-initiative.de/wiki/Mitmachen"
+  url = "/#mitmachen"
   color = "primary"
 
 [[buttons]]
