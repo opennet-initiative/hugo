@@ -28,6 +28,11 @@ subtitle = "Freifunk nach Mecklenburger Art"
   color = "primary"
 
 [[buttons]]
+  text = "Mitmachen"
+  url = "https://docs.opennet-initiative.de/wiki/Mitmachen"
+  color = "primary"
+
+[[buttons]]
   text = "Dokumentation"
   url = "https://docs.opennet-initiative.de/"
   color = "primary"
@@ -45,6 +50,11 @@ subtitle = "Freifunk nach Mecklenburger Art"
 [[buttons]]
   text = "Monitoring"
   url = "https://monitor.opennet-initiative.de/"
+  color = "primary"
+
+[[buttons]]
+  text = "Mitgliedsantrag"
+  url = "https://mitgliedsantrag.opennet-initiative.de/"
   color = "primary"
 
 +++
