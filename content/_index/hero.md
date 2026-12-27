@@ -57,4 +57,9 @@ subtitle = "Freifunk nach Mecklenburger Art"
   url = "https://mitgliedsantrag.opennet-initiative.de/"
   color = "primary"
 
+[[buttons]]
+  text = "Kontaktformular"
+  url = "/#kontakt"
+  color = "primary"
+
 +++

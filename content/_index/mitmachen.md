@@ -22,7 +22,7 @@ title = "Mitmachen!"
   color = "primary"
 
 [[buttons]]
-  text = "Kontakt"
+  text = "Kontaktmöglichkeiten"
   url = "https://docs.opennet-initiative.de/wiki/Impressum"
   color = "primary"
 

@@ -1,0 +1,48 @@
+<form class="kontaktformular" action="/kontakt-senden.php" method="post">
+  <div class="kontaktformular__zeile">
+    <label for="kontakt-name">Name</label>
+    <input id="kontakt-name" name="name" type="text" autocomplete="name" maxlength="120" required>
+  </div>
+
+  <div class="kontaktformular__zeile">
+    <label for="kontakt-email">E-Mail-Adresse</label>
+    <input id="kontakt-email" name="email" type="email" autocomplete="email" maxlength="254" required>
+  </div>
+
+  <div class="kontaktformular__zeile">
+    <label for="kontakt-betreff">Betreff</label>
+    <input id="kontakt-betreff" name="subject" type="text" maxlength="160" required>
+  </div>
+
+  <div class="kontaktformular__zeile">
+    <label for="kontakt-nachricht">Nachricht</label>
+    <textarea id="kontakt-nachricht" name="message" rows="7" maxlength="10000" required></textarea>
+  </div>
+
+  <div class="kontaktformular__honeypot" aria-hidden="true">
+    <label for="kontakt-website">Dieses Feld leer lassen</label>
+    <input id="kontakt-website" name="website" type="text" tabindex="-1" autocomplete="off">
+  </div>
+
+  <div class="kontaktformular__zeile kontaktformular__zeile--datenschutz">
+    <span></span>
+    <label>
+      <input name="privacy" type="checkbox" required>
+      Ich habe die <a href="https://docs.opennet-initiative.de/wiki/Opennet:Datenschutz">Datenschutzhinweise</a> gelesen.
+    </label>
+  </div>
+<div class="kontaktformular__zeile">
+  <label for="kontakt-spamtest">Spam-Schutz: Gib „opennet“ ein</label>
+  <input
+    id="kontakt-spamtest"
+    name="spamtest"
+    type="text"
+    autocomplete="off"
+    required
+    aria-describedby="kontakt-spamtest-hinweis">
+</div>
+  <div class="kontaktformular__zeile kontaktformular__zeile--aktion">
+    <span></span>
+    <button type="submit">Nachricht senden</button>
+  </div>
+</form>

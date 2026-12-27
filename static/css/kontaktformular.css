@@ -1,0 +1,54 @@
+.kontaktformular {
+  display: grid;
+  gap: 1rem;
+}
+
+.kontaktformular__zeile {
+  display: grid;
+  grid-template-columns: minmax(10rem, 1fr) 2fr;
+  align-items: start;
+  gap: 1rem;
+}
+
+.kontaktformular__zeile > label {
+  padding-top: 0.5rem;
+}
+
+.kontaktformular input[type="text"],
+.kontaktformular input[type="email"],
+.kontaktformular textarea {
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.kontaktformular__zeile--datenschutz > label {
+  padding-top: 0;
+}
+
+.kontaktformular__zeile--aktion button {
+  justify-self: start;
+}
+
+.kontaktformular__honeypot {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+@media (max-width: 600px) {
+  .kontaktformular__zeile {
+    grid-template-columns: 1fr;
+    gap: 0.35rem;
+  }
+
+  .kontaktformular__zeile > label {
+    padding-top: 0;
+  }
+
+  .kontaktformular__zeile--datenschutz > span,
+  .kontaktformular__zeile--aktion > span {
+    display: none;
+  }
+}
