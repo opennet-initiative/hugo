@@ -9,6 +9,25 @@ title = "Ein freies Kommunikationsnetz im Eigenbau -- das ist unser Opennet!"
 subtitle = ""
 #title_align = "left" # Default is center, can be left, right or center
 
+[[buttons]]
+  text = "Impressum"
+  url = "https://docs.opennet-initiative.de/wiki/Impressum"
+  color = "primary"
+
+[[buttons]]
+  text = "Datenschutz"
+  url = "https://docs.opennet-initiative.de/wiki/Opennet:Datenschutz"
+  color = "primary"
+
+[[buttons]]
+  text = "Wiki"
+  url = "https://docs.opennet-initiative.de/"
+  color = "primary"
+
+[[buttons]]
+  text = "Karte"
+  url = "https://map.opennet-initiative.de/"
+  color = "primary"
 
 +++
 <p align="justify">

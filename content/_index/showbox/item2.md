@@ -5,7 +5,7 @@ weight = 20
 
 [asset]
   image = "faq.png"
-  url = "https://wiki.opennet-initiative.de/wiki/Opennet_FAQ"
+  url = "https://docs.opennet-initiative.de/wiki/Opennet_FAQ"
 +++
 
 <p align="justify"> Wiederkehrende Fragen gibt es bei allen größeren Projekten. In unseren FAQ findest du die Antworten auf die häufigsten Fragen rund um unser Opennet. 

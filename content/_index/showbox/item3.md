@@ -5,7 +5,7 @@ weight = 30
 
 [asset]
   image = "wiki.png"
-  url = "https://wiki.opennet-initiative.de"
+  url = "https://docs.opennet-initiative.de"
 +++
 
 <p align="justify"> In den vergangenen Jahren hat sich so Einiges an Wissen angehäuft. Um hier einen Überblick zu behalten und es Neueinsteigern einfach zu machen, führen wir ein umfangreiches Wiki. 

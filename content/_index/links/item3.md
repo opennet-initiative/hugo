@@ -5,5 +5,5 @@ weight = 30
 
 [asset]
   icon = "fab fa-dev"
-  url = "http://dev.on-i.de/"
+  url = "http://dev.opennet-initiative.de/"
 +++

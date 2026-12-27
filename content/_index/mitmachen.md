@@ -18,7 +18,12 @@ title = "Mitmachen!"
 
 [[buttons]]
   text = "Weiterlesen"
-  url = "https://wiki.opennet-initiative.de/wiki/Mitmachen"
+  url = "https://docs.opennet-initiative.de/wiki/Mitmachen"
+  color = "primary"
+
+[[buttons]]
+  text = "Kontakt"
+  url = "https://docs.opennet-initiative.de/wiki/Impressum"
   color = "primary"
 
 +++
