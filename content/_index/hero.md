@@ -43,6 +43,11 @@ subtitle = "Freifunk nach Mecklenburger Art"
   color = "primary"
 
 [[buttons]]
+  text = "Mail"
+  url = "https://mail.opennet-initiative.de/"
+  color = "primary"
+
+[[buttons]]
   text = "CA"
   url = "https://ca.opennet-initiative.de/"
   color = "primary"
@@ -50,6 +55,16 @@ subtitle = "Freifunk nach Mecklenburger Art"
 [[buttons]]
   text = "Monitor"
   url = "https://monitor.opennet-initiative.de/"
+  color = "primary"
+
+[[buttons]]
+  text = "Git"
+  url = "https://https://github.com/opennet-initiative/"
+  color = "primary"
+
+[[buttons]]
+  text = "Downloads"
+  url = "https://downloads.opennet-initiative.de/"
   color = "primary"
 
 [[buttons]]
