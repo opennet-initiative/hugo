@@ -59,7 +59,7 @@ subtitle = "Freifunk nach Mecklenburger Art"
 
 [[buttons]]
   text = "Git"
-  url = "https://https://github.com/opennet-initiative/"
+  url = "https://github.com/opennet-initiative/"
   color = "primary"
 
 [[buttons]]
